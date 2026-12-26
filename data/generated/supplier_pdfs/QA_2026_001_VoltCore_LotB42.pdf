@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 946 >>
+stream
+BT
+/F1 14 Tf
+50 760 Td
+(SUPPLIER QUALITY INCIDENT REPORT - QA-2026-001) Tj
+/F1 10 Tf
+0 -24 Td
+(Report ID: QA-2026-001 | Date: 2026-10-14 | Severity: CRITICAL) Tj
+0 -15 Td
+(Supplier: VoltCore Components \(Supplier ID: SUP_VOLTCORE\)) Tj
+0 -15 Td
+(Affected Component: Li-Ion Pack v3 \(Component ID: COMP_LIION_V3\)) Tj
+0 -15 Td
+(Factory Lot Number: LOT-B42 \(Manufactured Sep 2026, Shenzhen Plant 2\)) Tj
+0 -15 Td
+(Affected Product SKUs: SmartVac X2 \(SKU_SMARTVAC_X2\), PowerBank Pro 20K \(SKU_POWERBANK_PRO\)) Tj
+0 -15 Td
+(Defect Category: Thermal Overheating / Battery Swelling) Tj
+0 -15 Td
+(Root Cause Summary: Defective separator membrane in LOT-B42 caused internal) Tj
+0 -15 Td
+(resistance spikes above 68C during rapid charging cycles.) Tj
+0 -15 Td
+(Immediate Action: Freeze outbound shipments of LOT-B42 units in APAC and EMEA hubs.) Tj
+0 -15 Td
+(Corrective Action Owner: VoltCore QA Team - Replacement Lot B50 ETA Nov 2026.) Tj
+0 -15 Td
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1308
+%%EOF

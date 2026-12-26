@@ -1,0 +1,16 @@
+supplier_id,supplier_name,location,tier,audit_status,specialty
+SUP_VOLTCORE,VoltCore Components,"Shenzhen, CN",Tier-1,UNDER_REVIEW,Battery & Power
+SUP_NORDICSHELL,NordicShell Plastics,"Gothenburg, SE",Tier-1,ACTIVE,Enclosures & Hinges
+SUP_AEROSEAL,AeroSeal Motors,"Osaka, JP",Tier-1,UNDER_REVIEW,Motors & Fans
+SUP_LUMINA,LuminaDisplay Tech,"Suwon, KR",Tier-1,ACTIVE,OLED & Touch Panels
+SUP_THERMOGUARD,ThermoGuard Heating,"Stuttgart, DE",Tier-2,UNDER_REVIEW,Heating Elements
+SUP_PUREFLOW,PureFlow Filtration,"Taipei, TW",Tier-1,ACTIVE,HEPA & Water Filters
+SUP_APEXCHIP,ApexChip Micro,"Hsinchu, TW",Tier-1,ACTIVE,IoT Controllers
+SUP_COBRAWIRE,CobraWire Harness,"Ho Chi Minh, VN",Tier-2,UNDER_REVIEW,Power Adapters & Cables
+SUP_SILVAGLASS,SilvaGlass Optics,"Jena, DE",Tier-2,ACTIVE,Tempered Glass & Lenses
+SUP_KINETICGEAR,KineticGear Drive,"Penang, MY",Tier-2,ACTIVE,Gearboxes & Actuators
+SUP_ACOUSTIX,Acoustix Audio Labs,"Austin, US",Tier-1,ACTIVE,Drivers & Microphones
+SUP_ECOPACK,EcoPack Logistics,"Jakarta, ID",Tier-3,ACTIVE,Protective Packaging
+SUP_TITANLOCK,TitanLock Hardware,"Monterrey, MX",Tier-2,ACTIVE,Latches & Clamps
+SUP_CRYOFLUX,CryoFlux Cooling,"Nagoya, JP",Tier-1,ACTIVE,Thermal Paste & Sinks
+SUP_SOLARCELL,SolarCell MicroPower,"Bengaluru, IN",Tier-2,ACTIVE,Charging ICs

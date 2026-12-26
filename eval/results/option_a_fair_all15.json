@@ -1,0 +1,323 @@
+[
+  {
+    "id": "Q01",
+    "tier": "Tier 1: Single-Hop",
+    "question": "Which products have customer complaints about battery swelling or overheating?",
+    "expected_entities": [
+      "SKU_SMARTVAC_X2",
+      "SKU_POWERBANK_PRO"
+    ],
+    "fair_vector_recall_pct": 100.0,
+    "matched": [
+      "SKU_SMARTVAC_X2",
+      "SKU_POWERBANK_PRO"
+    ],
+    "missed": [],
+    "latency_sec": 6.54,
+    "retrieved_top8_docs": "REVIEW:REV_0078, REVIEW:REV_0100, REVIEW:REV_0002, REVIEW:REV_0068, REVIEW:REV_0112, REVIEW:REV_0057, REVIEW:REV_0101, REVIEW:REV_0079",
+    "answer": "The products with customer complaints about battery swelling or overheating are:\n\n*   **SKU_SMARTVAC_X2**:\n    *   Complaints of battery swelling and getting scorching hot (Reviews REV_0078, REV_0100).\n*   **SKU_POWERBANK_PRO**:\n    *   Complaints of battery thermal issues, overheating, and casing bulging (Reviews REV_0002, REV_0068, REV_0112, REV_0057, REV_0101, REV_0079)."
+  },
+  {
+    "id": "Q02",
+    "tier": "Tier 1: Single-Hop",
+    "question": "What defect did customers report for the FlexArm Desk Lamp and FoldTab 11?",
+    "expected_entities": [
+      "SKU_FOLDTAB_11",
+      "SKU_CLAMLAMP",
+      "COMP_HINGE_P4"
+    ],
+    "fair_vector_recall_pct": 66.7,
+    "matched": [
+      "SKU_FOLDTAB_11",
+      "SKU_CLAMLAMP"
+    ],
+    "missed": [
+      "COMP_HINGE_P4"
+    ],
+    "latency_sec": 5.39,
+    "retrieved_top8_docs": "REVIEW:REV_0064, REVIEW:REV_0009, REVIEW:REV_0042, REVIEW:REV_0108, REVIEW:REV_0031, REVIEW:REV_0075, REVIEW:REV_0086, REVIEW:REV_0119",
+    "answer": "Customers reported that the FoldTab 11 had a \"Plastic hinge feels super brittle—cracked near the corner\" (Reviews [REV_0064], [REV_0009], [REV_0042], [REV_0108], [REV_0031], [REV_0075]) and that \"The folding hinge on my FoldTab snapped right down the middle after normal opening!\" (Reviews [REV_0086], [REV_0119]).\n\nInformation regarding defects for the FlexArm Desk Lamp is missing."
+  },
+  {
+    "id": "Q03",
+    "tier": "Tier 1: Single-Hop",
+    "question": "Which products show reports of USB-C sparking or melted cable insulation?",
+    "expected_entities": [
+      "SKU_FASTCHARGE_100",
+      "SKU_DOCKPRO"
+    ],
+    "fair_vector_recall_pct": 100.0,
+    "matched": [
+      "SKU_FASTCHARGE_100",
+      "SKU_DOCKPRO"
+    ],
+    "missed": [],
+    "latency_sec": 5.39,
+    "retrieved_top8_docs": "REVIEW:REV_0084, REVIEW:REV_0062, REVIEW:REV_0106, REVIEW:REV_0007, REVIEW:REV_0018, REVIEW:REV_0095, REVIEW:REV_0073, REVIEW:REV_0008",
+    "answer": "The product that shows reports of USB-C sparking or melted cable insulation is SKU: SKU_FASTCHARGE_100, as reported in reviews [REV_0084], [REV_0062], [REV_0106], [REV_0007], [REV_0018], [REV_0095], and [REV_0073]. Another product, SKU: SKU_DOCKPRO, also shows reports of a USB-C cable getting burning hot and sparking, as reported in review [REV_0008]."
+  },
+  {
+    "id": "Q04",
+    "tier": "Tier 1: Single-Hop",
+    "question": "What issue is described in supplier report QA-2026-002?",
+    "expected_entities": [
+      "SUP_AEROSEAL",
+      "COMP_BRUSHLESS_M9",
+      "LOT-M91"
+    ],
+    "fair_vector_recall_pct": 33.3,
+    "matched": [
+      "LOT-M91"
+    ],
+    "missed": [
+      "SUP_AEROSEAL",
+      "COMP_BRUSHLESS_M9"
+    ],
+    "latency_sec": 6.36,
+    "retrieved_top8_docs": "SUPPLIER_PDF:QA-2026-008, SUPPLIER_PDF:QA-2026-003, SUPPLIER_PDF:QA-2026-002, SUPPLIER_PDF:QA-2026-001, SUPPLIER_PDF:QA-2026-004, SUPPLIER_PDF:QA-2026-007, SUPPLIER_PDF:QA-2026-010, SUPPLIER_PDF:QA-2026-005",
+    "answer": "The issue described in supplier report QA-2026-002 is **MOTOR_BEARING_FAILURE**. Specifically, under-lubricated ceramic shaft bearings in LOT-M91 failed after 180 continuous operating hours, producing loud rattling and motor stall."
+  },
+  {
+    "id": "Q05",
+    "tier": "Tier 1: Single-Hop",
+    "question": "Which supplier passed their routine quarterly OLED audit with no corrective action needed?",
+    "expected_entities": [
+      "SUP_LUMINA",
+      "COMP_OLED_27B"
+    ],
+    "fair_vector_recall_pct": 50.0,
+    "matched": [
+      "SUP_LUMINA"
+    ],
+    "missed": [
+      "COMP_OLED_27B"
+    ],
+    "latency_sec": 5.43,
+    "retrieved_top8_docs": "SUPPLIER_PDF:QA-2026-006, SUPPLIER:SUP_LUMINA, REVIEW:REV_0264, REVIEW:REV_0184, REVIEW:REV_0193, REVIEW:REV_0288, REVIEW:REV_0190, PRODUCT:SKU_OLEDMON_27",
+    "answer": "LuminaDisplay Tech (SUP_LUMINA) passed their routine quarterly OLED audit with no corrective action needed, as indicated in [SUPPLIER_PDF | QA-2026-006]."
+  },
+  {
+    "id": "Q06",
+    "tier": "Tier 2: Two-Hop Relational",
+    "question": "Which supplier is responsible for the battery overheating complaints across our Q4 electronics reviews?",
+    "expected_entities": [
+      "SUP_VOLTCORE",
+      "COMP_LIION_V3",
+      "LOT-B42"
+    ],
+    "fair_vector_recall_pct": 33.3,
+    "matched": [
+      "SUP_VOLTCORE"
+    ],
+    "missed": [
+      "COMP_LIION_V3",
+      "LOT-B42"
+    ],
+    "latency_sec": 4.67,
+    "retrieved_top8_docs": "SUPPLIER_PDF:QA-2026-001, REVIEW:REV_0002, REVIEW:REV_0079, REVIEW:REV_0101, REVIEW:REV_0068, REVIEW:REV_0035, REVIEW:REV_0100, REVIEW:REV_0057",
+    "answer": "VoltCore Components (SUP_VOLTCORE) is responsible for the battery overheating complaints. This is identified in [SUPPLIER_PDF | QA-2026-001]."
+  },
+  {
+    "id": "Q07",
+    "tier": "Tier 2: Two-Hop Relational",
+    "question": "Which supplier and component caused customers to complain that their kitchen appliances turn on but refuse to heat water?",
+    "expected_entities": [
+      "SUP_THERMOGUARD",
+      "COMP_COIL_H7",
+      "LOT-H19"
+    ],
+    "fair_vector_recall_pct": 66.7,
+    "matched": [
+      "SUP_THERMOGUARD",
+      "COMP_COIL_H7"
+    ],
+    "missed": [
+      "LOT-H19"
+    ],
+    "latency_sec": 5.16,
+    "retrieved_top8_docs": "SUPPLIER_PDF:QA-2026-003, REVIEW:REV_0017, REVIEW:REV_0105, REVIEW:REV_0083, REVIEW:REV_0061, REVIEW:REV_0072, REVIEW:REV_0006, REVIEW:REV_0094",
+    "answer": "The reviews REV_0017, REV_0105, REV_0083, REV_0006, and REV_0094 all describe kitchen appliances (SKU: SKU_SMARTKETTLE) that turn on but refuse to heat water, specifically stating \"panel turns on but heating coil stays cold.\" This issue is directly linked to a defect in the ThermoCoil H7 (COMP_COIL_H7) component from the supplier ThermoGuard Heating (SUP_THERMOGUARD), as detailed in QA Report QA-2026-003. The report indicates a \"HEATING_COIL_FAILURE\" due to calibration drift on thermal cutoff sensors."
+  },
+  {
+    "id": "Q08",
+    "tier": "Tier 2: Two-Hop Relational",
+    "question": "Which supplier is linked to loud fan grinding and bearing seizure complaints, and which SKUs are affected?",
+    "expected_entities": [
+      "SUP_AEROSEAL",
+      "SKU_AIRPURE_PRO",
+      "SKU_DESKFAN_Q"
+    ],
+    "fair_vector_recall_pct": 66.7,
+    "matched": [
+      "SUP_AEROSEAL",
+      "SKU_DESKFAN_Q"
+    ],
+    "missed": [
+      "SKU_AIRPURE_PRO"
+    ],
+    "latency_sec": 5.35,
+    "retrieved_top8_docs": "REVIEW:REV_0092, REVIEW:REV_0037, REVIEW:REV_0070, REVIEW:REV_0081, REVIEW:REV_0059, SUPPLIER_PDF:QA-2026-002, REVIEW:REV_0026, REVIEW:REV_0103",
+    "answer": "The supplier linked to loud fan grinding and bearing seizure complaints is **AeroSeal Motors (SUP_AEROSEAL)**.\n\nThe affected SKU is **SKU_DESKFAN_Q**."
+  },
+  {
+    "id": "Q09",
+    "tier": "Tier 2: Two-Hop Relational",
+    "question": "Connect the USB-C sparking complaints to the underlying supplier, component, and factory lot number.",
+    "expected_entities": [
+      "SUP_COBRAWIRE",
+      "COMP_USB_CORD_C8",
+      "LOT-C88"
+    ],
+    "fair_vector_recall_pct": 100.0,
+    "matched": [
+      "SUP_COBRAWIRE",
+      "COMP_USB_CORD_C8",
+      "LOT-C88"
+    ],
+    "missed": [],
+    "latency_sec": 5.13,
+    "retrieved_top8_docs": "SUPPLIER_PDF:QA-2026-004, REVIEW:REV_0029, REVIEW:REV_0106, REVIEW:REV_0062, REVIEW:REV_0007, REVIEW:REV_0008, REVIEW:REV_0095, REVIEW:REV_0073",
+    "answer": "The USB-C sparking complaints are connected to SUP_COBRAWIRE (CobraWire Harness), specifically due to a defect in their Braided USB-C Harness C8 (COMP_USB_CORD_C8). The factory lot number associated with this defect is LOT-C88, as detailed in [SUPPLIER_PDF | QA-2026-004]. This defect, described as USBC_SPARKING, is caused by cold solder joints on the VBUS pin in LOT-C88, leading to arcing under a 100W Power Delivery load.\n\nThe affected LOT-C88 is to be quarantined across the Dallas and Rotterdam warehouses, as per [SUPPLIER_PDF | QA-2026-004]."
+  },
+  {
+    "id": "Q10",
+    "tier": "Tier 2: Two-Hop Relational",
+    "question": "Which supplier's manufacturing process change (excess recycled resin) caused snapped hinges reported in customer reviews?",
+    "expected_entities": [
+      "SUP_NORDICSHELL",
+      "COMP_HINGE_P4",
+      "LOT-P07"
+    ],
+    "fair_vector_recall_pct": 33.3,
+    "matched": [
+      "SUP_NORDICSHELL"
+    ],
+    "missed": [
+      "COMP_HINGE_P4",
+      "LOT-P07"
+    ],
+    "latency_sec": 5.15,
+    "retrieved_top8_docs": "SUPPLIER_PDF:QA-2026-005, REVIEW:REV_0108, REVIEW:REV_0075, REVIEW:REV_0009, REVIEW:REV_0064, REVIEW:REV_0020, REVIEW:REV_0042, REVIEW:REV_0031",
+    "answer": "The supplier **NordicShell Plastics (SUP_NORDICSHELL)**'s manufacturing process change (excess recycled resin) caused snapped hinges reported in customer reviews. This is detailed in [SUPPLIER_PDF | QA-2026-005]."
+  },
+  {
+    "id": "Q11",
+    "tier": "Tier 3: Three-Hop Supply Chain Impact",
+    "question": "If Factory Lot LOT-B42 from VoltCore is recalled due to thermal overheating, which warehouses hold affected inventory and how many total units are at risk?",
+    "expected_entities": [
+      "WH_JKT",
+      "WH_SGP",
+      "WH_BER",
+      "WH_RTM",
+      "SKU_SMARTVAC_X2",
+      "SKU_POWERBANK_PRO"
+    ],
+    "fair_vector_recall_pct": 100.0,
+    "matched": [
+      "WH_JKT",
+      "WH_SGP",
+      "WH_BER",
+      "WH_RTM",
+      "SKU_SMARTVAC_X2",
+      "SKU_POWERBANK_PRO"
+    ],
+    "missed": [],
+    "latency_sec": 5.46,
+    "retrieved_top8_docs": "INVENTORY:SKU_POWERBANK_PRO_WH_BER, INVENTORY:SKU_POWERBANK_PRO_WH_RTM, INVENTORY:SKU_SMARTVAC_X2_WH_BER, SUPPLIER_PDF:QA-2026-001, INVENTORY:SKU_POWERBANK_PRO_WH_JKT, INVENTORY:SKU_SMARTVAC_X2_WH_JKT, INVENTORY:SKU_SMARTVAC_X2_WH_SGP, INVENTORY:SKU_FASTCHARGE_100_WH_DAL",
+    "answer": "If Factory Lot LOT-B42 from VoltCore is recalled due to thermal overheating, the warehouses holding affected inventory are:\n\n*   **WH_BER**: holds 640 units of SKU_POWERBANK_PRO and 310 units of SKU_SMARTVAC_X2.\n*   **WH_RTM**: holds 510 units of SKU_POWERBANK_PRO.\n*   **WH_JKT**: holds 850 units of SKU_POWERBANK_PRO and 420 units of SKU_SMARTVAC_X2.\n*   **WH_SGP**: holds 280 units of SKU_SMARTVAC_X2.\n\nThe total units at risk are 640 + 310 + 510 + 850 + 420 + 280 = **3010 units**."
+  },
+  {
+    "id": "Q12",
+    "tier": "Tier 3: Three-Hop Supply Chain Impact",
+    "question": "Which warehouses need to quarantine products affected by the CobraWire USB-C sparking incident (LOT-C88), and what is the combined unit count?",
+    "expected_entities": [
+      "WH_DAL",
+      "WH_RTM",
+      "SKU_FASTCHARGE_100",
+      "SKU_DOCKPRO"
+    ],
+    "fair_vector_recall_pct": 100.0,
+    "matched": [
+      "WH_DAL",
+      "WH_RTM",
+      "SKU_FASTCHARGE_100",
+      "SKU_DOCKPRO"
+    ],
+    "missed": [],
+    "latency_sec": 6.14,
+    "retrieved_top8_docs": "SUPPLIER_PDF:QA-2026-004, INVENTORY:SKU_FASTCHARGE_100_WH_DAL, INVENTORY:SKU_FASTCHARGE_100_WH_RTM, INVENTORY:SKU_FASTCHARGE_100_WH_BER, INVENTORY:SKU_FASTCHARGE_100_WH_JKT, INVENTORY:SKU_DOCKPRO_WH_RTM, INVENTORY:SKU_FASTCHARGE_100_WH_SGP, INVENTORY:SKU_DOCKPRO_WH_DAL",
+    "answer": "The warehouses that need to quarantine products affected by the CobraWire USB-C sparking incident (LOT-C88) are WH_DAL (Dallas) and WH_RTM (Rotterdam).\n\nThe combined unit count for LOT-C88 across these warehouses is:\n*   **WH_DAL**: 720 units [INVENTORY | SKU_FASTCHARGE_100_WH_DAL] + 340 units [INVENTORY | SKU_DOCKPRO_WH_DAL] = 1060 units\n*   **WH_RTM**: 490 units [INVENTORY | SKU_FASTCHARGE_100_WH_RTM] + 260 units [INVENTORY | SKU_DOCKPRO_WH_RTM] = 750 units\n\nTotal combined unit count: 1060 + 750 = **1810 units**."
+  },
+  {
+    "id": "Q13",
+    "tier": "Tier 3: Three-Hop Supply Chain Impact",
+    "question": "Trace customer complaints about loud rattling fans back to the responsible supplier and list every warehouse holding affected LOT-M91 stock.",
+    "expected_entities": [
+      "SUP_AEROSEAL",
+      "WH_TYO",
+      "WH_SGP",
+      "SKU_AIRPURE_PRO",
+      "SKU_DESKFAN_Q"
+    ],
+    "fair_vector_recall_pct": 60.0,
+    "matched": [
+      "SUP_AEROSEAL",
+      "WH_SGP",
+      "SKU_DESKFAN_Q"
+    ],
+    "missed": [
+      "WH_TYO",
+      "SKU_AIRPURE_PRO"
+    ],
+    "latency_sec": 5.18,
+    "retrieved_top8_docs": "SUPPLIER_PDF:QA-2026-002, SUPPLIER_PDF:QA-2026-001, SUPPLIER_PDF:QA-2026-004, PRODUCT:SKU_DESKFAN_Q, SUPPLIER_PDF:QA-2026-003, SUPPLIER_PDF:QA-2026-005, INVENTORY:SKU_DESKFAN_Q_WH_RTM, INVENTORY:SKU_DESKFAN_Q_WH_SGP",
+    "answer": "The responsible supplier is AeroSeal Motors (SUP_AEROSEAL) due to the defect MOTOR_BEARING_FAILURE in Lot LOT-M91, which produces loud rattling (referenced in [SUPPLIER_PDF | QA-2026-002]).\n\nThe context does not list any warehouses holding stock of LOT-M91 for SKU_DESKFAN_Q. The inventory records for SKU_DESKFAN_Q at WH_RTM and WH_SGP show lot numbers LOT-STD-20 and LOT-STD-87 respectively, not LOT-M91 (referenced in [INVENTORY | SKU_DESKFAN_Q_WH_RTM] and [INVENTORY | SKU_DESKFAN_Q_WH_SGP]). Therefore, the information needed to answer which warehouses are holding affected LOT-M91 stock is missing."
+  },
+  {
+    "id": "Q14",
+    "tier": "Tier 3: Three-Hop Supply Chain Impact",
+    "question": "Which EMEA warehouses hold stock impacted by ThermoGuard's premature thermal fuse blowout (LOT-H19), and across which products?",
+    "expected_entities": [
+      "WH_BER",
+      "WH_RTM",
+      "SKU_BREWMASTER",
+      "SKU_SMARTKETTLE"
+    ],
+    "fair_vector_recall_pct": 0.0,
+    "matched": [],
+    "missed": [
+      "WH_BER",
+      "WH_RTM",
+      "SKU_BREWMASTER",
+      "SKU_SMARTKETTLE"
+    ],
+    "latency_sec": 5.16,
+    "retrieved_top8_docs": "WAREHOUSE:WH_RTM, WAREHOUSE:WH_BER, SUPPLIER_PDF:QA-2026-003, SUPPLIER_PDF:QA-2026-001, WAREHOUSE:WH_SGP, SUPPLIER_PDF:QA-2026-004, INVENTORY:SKU_THERMOSTAT_AI_WH_RTM, INVENTORY:SKU_FASTCHARGE_100_WH_BER",
+    "answer": "The context provided does not contain information about which products are impacted by ThermoGuard's premature thermal fuse blowout (LOT-H19) in any warehouse, nor does it specify which warehouses hold stock of products containing the COMP_COIL_H7 component from LOT-H19.\n\nTherefore, I cannot answer which EMEA warehouses hold stock impacted by ThermoGuard's premature thermal fuse blowout (LOT-H19) or across which products. The information is missing."
+  },
+  {
+    "id": "Q15",
+    "tier": "Tier 3: Three-Hop Supply Chain Impact",
+    "question": "Across all CRITICAL supplier incidents in our PDFs, which warehouses have the highest exposure in total at-risk units?",
+    "expected_entities": [
+      "WH_JKT",
+      "WH_RTM",
+      "WH_DAL",
+      "WH_BER",
+      "WH_SGP"
+    ],
+    "fair_vector_recall_pct": 60.0,
+    "matched": [
+      "WH_RTM",
+      "WH_DAL",
+      "WH_BER"
+    ],
+    "missed": [
+      "WH_JKT",
+      "WH_SGP"
+    ],
+    "latency_sec": 7.3,
+    "retrieved_top8_docs": "INVENTORY:SKU_POWERBANK_PRO_WH_RTM, SUPPLIER_PDF:QA-2026-001, INVENTORY:SKU_POWERBANK_PRO_WH_BER, SUPPLIER_PDF:QA-2026-004, INVENTORY:SKU_AIRPURE_PRO_WH_SGP, INVENTORY:SKU_FASTCHARGE_100_WH_RTM, INVENTORY:SKU_DOCKPRO_WH_RTM, INVENTORY:SKU_DOCKPRO_WH_DAL",
+    "answer": "Based on the provided context, the warehouses with the highest exposure in total at-risk units from CRITICAL supplier incidents are:\n\n1.  **WH_RTM (Rotterdam warehouse)**: 1260 units\n    *   SKU_POWERBANK_PRO: 510 units (from [INVENTORY | SKU_POWERBANK_PRO_WH_RTM] tied to [SUPPLIER_PDF | QA-2026-001])\n    *   SKU_FASTCHARGE_100: 490 units (from [INVENTORY | SKU_FASTCHARGE_100_WH_RTM] tied to [SUPPLIER_PDF | QA-2026-004])\n    *   SKU_DOCKPRO: 260 units (from [INVENTORY | SKU_DOCKPRO_WH_RTM] tied to [SUPPLIER_PDF | QA-2026-004])\n\n2.  **WH_BER**: 640 units\n    *   SKU_POWERBANK_PRO: 640 units (from [INVENTORY | SKU_POWERBANK_PRO_WH_BER] tied to [SUPPLIER_PDF | QA-2026-001])\n\n3.  **WH_DAL (Dallas warehouse)**: 340 units\n    *   SKU_DOCKPRO: 340 units (from [INVENTORY | SKU_DOCKPRO_WH_DAL] tied to [SUPPLIER_PDF | QA-2026-004])\n\nThe total at-risk units for WH_RTM is 510 + 490 + 260 = 1260 units."
+  }
+]

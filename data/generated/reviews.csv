@@ -1,0 +1,301 @@
+review_id,review_date,sku_id,rating,channel,review_text
+REV_0236,2026-11-02,SKU_CAM_OUTDOOR,4,App_Review,Using SC-4K daily for two months now—super reliable and quiet.
+REV_0003,2026-10-06,SKU_AIRPURE_PRO,2,Support_Ticket,Stopped spinning completely after loud high-pitched squealing from the AP-Pro fan.
+REV_0098,2026-10-06,SKU_CLAMLAMP,1,Support_Ticket,Brittle plastic hinge snapped on FlexArm right out of the box.
+REV_0085,2026-11-14,SKU_DOCKPRO,2,Web_Review,The attached USB-C cable on UniDock got burning hot and sparked slightly when plugged into PD power.
+REV_0238,2026-10-05,SKU_DOCKPRO,5,App_Review,Great design and easy setup. Would happily buy another UD-Pro.
+REV_0119,2026-10-14,SKU_FOLDTAB_11,1,Return_Note,The folding hinge on my FT-11 snapped right down the middle after normal opening!
+REV_0150,2026-10-22,SKU_CAM_OUTDOOR,5,App_Review,Great design and easy setup. Would happily buy another SC-4K.
+REV_0118,2026-10-20,SKU_DOCKPRO,1,Support_Ticket,The attached USB-C cable on UniDock got burning hot and sparked slightly when plugged into PD power.
+REV_0282,2026-10-14,SKU_DESKFAN_Q,5,App_Review,Five stars for the QB Fan. Performs exactly as advertised.
+REV_0097,2026-11-14,SKU_FOLDTAB_11,2,Return_Note,The folding hinge on my FT-11 snapped right down the middle after normal opening!
+REV_0155,2026-10-07,SKU_THERMOSTAT_AI,5,Web_Review,"Really solid build quality on the EcoClimate. Works smoothly every day, zero complaints."
+REV_0109,2026-10-01,SKU_CLAMLAMP,1,Return_Note,Brittle plastic hinge snapped on FlexArm right out of the box.
+REV_0232,2026-10-03,SKU_FOLDTAB_11,4,Web_Review,Five stars for the FoldTab. Performs exactly as advertised.
+REV_0090,2026-10-10,SKU_POWERBANK_PRO,2,Support_Ticket,Warning: my PowerBank 20K puffed up and got dangerously hot when fast charging my laptop. Returning now.
+REV_0028,2026-10-13,SKU_SMARTKETTLE,1,Return_Note,"TS Kettle stopped boiling completely after one week, panel turns on but heating coil stays cold."
+REV_0145,2026-10-16,SKU_HUMIDIFY_S,5,Web_Review,Fast shipping and the MC Humidifier exceeded my expectations for the price.
+REV_0192,2026-10-18,SKU_POWERBANK_PRO,5,App_Review,Fast shipping and the PowerBank 20K exceeded my expectations for the price.
+REV_0268,2026-10-10,SKU_BREWMASTER,4,App_Review,Five stars for the BrewMaster Mini Espresso. Performs exactly as advertised.
+REV_0269,2026-10-03,SKU_WATERPURE,5,App_Review,Fast shipping and the AquaClear exceeded my expectations for the price.
+REV_0281,2026-10-29,SKU_EARBUDS_ANC,4,App_Review,"Really solid build quality on the SonicPods ANC. Works smoothly every day, zero complaints."
+REV_0091,2026-11-11,SKU_AIRPURE_PRO,2,Web_Review,Stopped spinning completely after loud high-pitched squealing from the AP-Pro fan.
+REV_0230,2026-10-27,SKU_CLAMLAMP,4,App_Review,Five stars for the FlexArm Desk Lamp. Performs exactly as advertised.
+REV_0046,2026-10-11,SKU_POWERBANK_PRO,1,Support_Ticket,Warning: my PB-20K puffed up and got dangerously hot when fast charging my laptop. Returning now.
+REV_0185,2026-11-22,SKU_SOUNDBAR_M,5,Web_Review,"Really solid build quality on the CinemaBar. Works smoothly every day, zero complaints."
+REV_0025,2026-10-12,SKU_AIRPURE_PRO,2,Support_Ticket,Motor bearing noise on AP-Pro is unbearable at night—sounds like metal scraping inside.
+REV_0012,2026-10-07,SKU_SMARTVAC_X2,1,Web_Review,"Loved suction at first, but after 3 weeks the X2 vac battery overheated and shut off mid-clean."
+REV_0251,2026-10-03,SKU_POWERBANK_PRO,4,Web_Review,Using PowerBank 20K daily for two months now—super reliable and quiet.
+REV_0009,2026-10-16,SKU_FOLDTAB_11,1,Web_Review,Plastic hinge feels super brittle—cracked near the corner on my FT-11 within 2 weeks.
+REV_0029,2026-10-15,SKU_FASTCHARGE_100,1,Web_Review,Saw tiny sparks at the USB-C plug on my HyperCharge and the braided cable insulation started melting!
+REV_0005,2026-11-15,SKU_BREWMASTER,1,Web_Review,Dead on day 10—BM Mini powers on with lights blinking but refuses to heat water at all.
+REV_0149,2026-11-25,SKU_DESKFAN_Q,5,App_Review,Five stars for the QuietBreeze. Performs exactly as advertised.
+REV_0069,2026-10-25,SKU_AIRPURE_PRO,2,Web_Review,Stopped spinning completely after loud high-pitched squealing from the AP-Pro fan.
+REV_0001,2026-11-13,SKU_SMARTVAC_X2,1,Support_Ticket,Returned the SV-X2 immediately—base felt burning hot while charging and smelled like melted battery.
+REV_0257,2026-10-24,SKU_OLEDMON_27,5,App_Review,Great design and easy setup. Would happily buy another CrystalView.
+REV_0204,2026-10-29,SKU_THERMOSTAT_AI,4,App_Review,Five stars for the EcoClimate Dial. Performs exactly as advertised.
+REV_0056,2026-11-02,SKU_SMARTVAC_X2,1,Return_Note,"Loved suction at first, but after 3 weeks the SmartVac battery overheated and shut off mid-clean."
+REV_0140,2026-10-19,SKU_HUMIDIFY_S,4,Web_Review,Great design and easy setup. Would happily buy another MC Humidifier.
+REV_0101,2026-10-15,SKU_POWERBANK_PRO,1,Web_Review,Battery thermal issue on PowerBank 20K. Too hot to hold after 30 minutes plugged in.
+REV_0216,2026-11-07,SKU_CAM_OUTDOOR,5,Web_Review,Using SC-4K daily for two months now—super reliable and quiet.
+REV_0200,2026-10-08,SKU_TRAVELCASE,4,App_Review,Fast shipping and the ArmorCase Carry-On exceeded my expectations for the price.
+REV_0237,2026-11-25,SKU_SOLAR_PACK,4,App_Review,Great design and easy setup. Would happily buy another SunTrail 30W Solar.
+REV_0260,2026-11-16,SKU_TRAVELCASE,5,Web_Review,Fast shipping and the AC CarryOn exceeded my expectations for the price.
+REV_0205,2026-10-30,SKU_SOUNDBAR_M,5,App_Review,"Really solid build quality on the CinemaBar Mini. Works smoothly every day, zero complaints."
+REV_0265,2026-10-14,SKU_DOCKPRO,4,Web_Review,Fast shipping and the UniDock exceeded my expectations for the price.
+REV_0063,2026-10-27,SKU_DOCKPRO,1,Return_Note,Melted connector tip on UD-Pro after a week of 100W pass-through charging. Immediate return.
+REV_0026,2026-11-21,SKU_DESKFAN_Q,1,Support_Ticket,Fan motor in QuietBreeze seized with a screeching sound. Definitely a bad bearing.
+REV_0258,2026-11-13,SKU_EARBUDS_ANC,4,App_Review,Using SonicPods ANC daily for two months now—super reliable and quiet.
+REV_0002,2026-10-16,SKU_POWERBANK_PRO,1,Support_Ticket,Battery thermal issue on PB-20K. Too hot to hold after 30 minutes plugged in.
+REV_0207,2026-10-05,SKU_MINI_DRONE,4,Web_Review,Five stars for the SkyMini. Performs exactly as advertised.
+REV_0254,2026-11-02,SKU_DESKFAN_Q,4,App_Review,Great design and easy setup. Would happily buy another QuietBreeze Desk Fan.
+REV_0112,2026-10-31,SKU_POWERBANK_PRO,1,Return_Note,The PowerBank 20K overheats like crazy on 65W charge—casing actually bulged slightly on one side!
+REV_0244,2026-11-03,SKU_THERMOSTAT_AI,5,Web_Review,Using EcoClimate Dial daily for two months now—super reliable and quiet.
+REV_0206,2026-10-28,SKU_TRAVELCASE,5,App_Review,Great design and easy setup. Would happily buy another ArmorCase Carry-On.
+REV_0161,2026-10-28,SKU_AIRPURE_PRO,5,Web_Review,"Really solid build quality on the AP-Pro. Works smoothly every day, zero complaints."
+REV_0130,2026-11-18,SKU_TRAVELCASE,4,Web_Review,Five stars for the ArmorCase. Performs exactly as advertised.
+REV_0049,2026-10-03,SKU_BREWMASTER,2,Return_Note,Thermal fuse seems blown on my BrewMaster. Water stays ice cold even after 15 minutes.
+REV_0259,2026-10-07,SKU_CAM_OUTDOOR,5,App_Review,Great design and easy setup. Would happily buy another SC-4K.
+REV_0264,2026-11-02,SKU_OLEDMON_27,5,Web_Review,Using CrystalView 27 OLED daily for two months now—super reliable and quiet.
+REV_0159,2026-11-10,SKU_MINIPC_X,4,Web_Review,Five stars for the CubeBox. Performs exactly as advertised.
+REV_0037,2026-11-16,SKU_DESKFAN_Q,1,Return_Note,Fan motor in QuietBreeze seized with a screeching sound. Definitely a bad bearing.
+REV_0076,2026-11-23,SKU_CLAMLAMP,1,Support_Ticket,Brittle plastic hinge snapped on FlexArm right out of the box.
+REV_0113,2026-10-17,SKU_AIRPURE_PRO,1,Web_Review,After a month the AP-Pro started making a horrible loud grinding rattle and the fan motor seized up.
+REV_0292,2026-10-09,SKU_POWERBANK_PRO,5,Web_Review,Five stars for the PowerBank 20K. Performs exactly as advertised.
+REV_0096,2026-10-23,SKU_DOCKPRO,1,Support_Ticket,Melted connector tip on UD-Pro after a week of 100W pass-through charging. Immediate return.
+REV_0166,2026-11-01,SKU_BLENDER_PRO,5,App_Review,Fast shipping and the VortexBlend 1200 exceeded my expectations for the price.
+REV_0250,2026-10-23,SKU_THERMOSTAT_AI,5,App_Review,Using EcoClimate Dial daily for two months now—super reliable and quiet.
+REV_0050,2026-10-30,SKU_SMARTKETTLE,2,Support_Ticket,My TS Kettle shuts off lukewarm and then permanently stopped heating water. Useless!
+REV_0110,2026-11-05,SKU_BLENDER_PRO,2,Web_Review,Tried crushing ice with VB-1200 and the drive gear stripped completely—motor spins but blades don't.
+REV_0242,2026-11-03,SKU_MINI_DRONE,5,App_Review,Using SkyMini daily for two months now—super reliable and quiet.
+REV_0013,2026-10-19,SKU_POWERBANK_PRO,2,Web_Review,Warning: my PB-20K puffed up and got dangerously hot when fast charging my laptop. Returning now.
+REV_0103,2026-10-23,SKU_DESKFAN_Q,1,Support_Ticket,Fan motor in QB Fan seized with a screeching sound. Definitely a bad bearing.
+REV_0174,2026-11-23,SKU_FASTCHARGE_100,5,Web_Review,Five stars for the HyperCharge 100W GaN. Performs exactly as advertised.
+REV_0273,2026-10-11,SKU_SMARTKETTLE,5,Web_Review,Fast shipping and the TS Kettle exceeded my expectations for the price.
+REV_0222,2026-11-08,SKU_TRAVELCASE,4,Web_Review,Using AC CarryOn daily for two months now—super reliable and quiet.
+REV_0271,2026-10-20,SKU_SMARTLOCK_V2,5,App_Review,Using HomeGuard Lock v2 daily for two months now—super reliable and quiet.
+REV_0092,2026-10-30,SKU_DESKFAN_Q,1,Return_Note,Fan motor in QB Fan seized with a screeching sound. Definitely a bad bearing.
+REV_0235,2026-10-12,SKU_DESKFAN_Q,5,Web_Review,Five stars for the QuietBreeze. Performs exactly as advertised.
+REV_0285,2026-10-08,SKU_SMARTLOCK_V2,4,Web_Review,Five stars for the HG Lock. Performs exactly as advertised.
+REV_0014,2026-10-14,SKU_AIRPURE_PRO,1,Web_Review,Stopped spinning completely after loud high-pitched squealing from the AP-Pro fan.
+REV_0246,2026-11-08,SKU_DESKFAN_Q,4,App_Review,"Really solid build quality on the QB Fan. Works smoothly every day, zero complaints."
+REV_0066,2026-10-20,SKU_BLENDER_PRO,2,Support_Ticket,Coupler teeth shredded on my VB-1200 during my third smoothie.
+REV_0241,2026-10-06,SKU_WATERPURE,5,App_Review,Fast shipping and the AquaClear Pitcher Pro exceeded my expectations for the price.
+REV_0179,2026-11-20,SKU_CAM_OUTDOOR,5,App_Review,Five stars for the SentinelCam. Performs exactly as advertised.
+REV_0177,2026-10-03,SKU_BLENDER_PRO,4,App_Review,Fast shipping and the VortexBlend exceeded my expectations for the price.
+REV_0198,2026-11-22,SKU_FOLDTAB_11,5,Web_Review,Fast shipping and the FoldTab exceeded my expectations for the price.
+REV_0255,2026-11-15,SKU_MINI_DRONE,4,Web_Review,Fast shipping and the S1 drone exceeded my expectations for the price.
+REV_0203,2026-11-17,SKU_MINI_DRONE,5,Web_Review,Great design and easy setup. Would happily buy another SkyMini.
+REV_0247,2026-10-30,SKU_SHIPBOX_KIT,5,App_Review,Five stars for the PM Kit. Performs exactly as advertised.
+REV_0138,2026-10-04,SKU_SMARTKETTLE,5,App_Review,Using TS Kettle daily for two months now—super reliable and quiet.
+REV_0132,2026-11-07,SKU_WATERPURE,4,App_Review,Great design and easy setup. Would happily buy another AC Pitcher.
+REV_0290,2026-11-17,SKU_SMARTVAC_X2,5,Web_Review,"Really solid build quality on the SmartVac. Works smoothly every day, zero complaints."
+REV_0060,2026-10-19,SKU_BREWMASTER,1,Web_Review,Thermal fuse seems blown on my BrewMaster. Water stays ice cold even after 15 minutes.
+REV_0107,2026-10-31,SKU_DOCKPRO,1,Return_Note,Melted connector tip on UD-Pro after a week of 100W pass-through charging. Immediate return.
+REV_0117,2026-10-29,SKU_FASTCHARGE_100,2,Web_Review,Scary experience: HC-100W cable port arced and smelled burnt when charging my MacBook at 100W.
+REV_0057,2026-11-17,SKU_POWERBANK_PRO,1,Return_Note,The PowerBank 20K overheats like crazy on 65W charge—casing actually bulged slightly on one side!
+REV_0240,2026-10-02,SKU_DOCKPRO,5,App_Review,Five stars for the UniDock Pro Hub. Performs exactly as advertised.
+REV_0213,2026-10-21,SKU_TRAVELCASE,4,App_Review,Using ArmorCase daily for two months now—super reliable and quiet.
+REV_0146,2026-11-08,SKU_THERMOSTAT_AI,4,App_Review,Fast shipping and the EC Dial exceeded my expectations for the price.
+REV_0010,2026-11-23,SKU_CLAMLAMP,2,Support_Ticket,The swivel joint on FA Lamp fractured cleanly while adjusting the lamp angle.
+REV_0059,2026-10-16,SKU_DESKFAN_Q,1,Support_Ticket,Fan motor in QB Fan seized with a screeching sound. Definitely a bad bearing.
+REV_0108,2026-10-19,SKU_FOLDTAB_11,1,Web_Review,Plastic hinge feels super brittle—cracked near the corner on my FoldTab within 2 weeks.
+REV_0193,2026-10-16,SKU_OLEDMON_27,5,App_Review,Using CrystalView 27 OLED daily for two months now—super reliable and quiet.
+REV_0088,2026-10-22,SKU_BLENDER_PRO,1,Return_Note,Coupler teeth shredded on my VortexBlend during my third smoothie.
+REV_0173,2026-11-06,SKU_TRAVELCASE,5,App_Review,"Really solid build quality on the AC CarryOn. Works smoothly every day, zero complaints."
+REV_0104,2026-10-30,SKU_BREWMASTER,1,Return_Note,Thermal fuse seems blown on my BM Mini. Water stays ice cold even after 15 minutes.
+REV_0154,2026-10-09,SKU_THERMOSTAT_AI,4,App_Review,Using EC Dial daily for two months now—super reliable and quiet.
+REV_0062,2026-10-25,SKU_FASTCHARGE_100,1,Web_Review,Saw tiny sparks at the USB-C plug on my HyperCharge and the braided cable insulation started melting!
+REV_0276,2026-11-23,SKU_WATERPURE,5,App_Review,Fast shipping and the AquaClear Pitcher Pro exceeded my expectations for the price.
+REV_0125,2026-10-18,SKU_DESKFAN_Q,4,App_Review,"Really solid build quality on the QuietBreeze Desk Fan. Works smoothly every day, zero complaints."
+REV_0038,2026-11-12,SKU_BREWMASTER,2,Return_Note,Thermal fuse seems blown on my BM Mini. Water stays ice cold even after 15 minutes.
+REV_0070,2026-11-16,SKU_DESKFAN_Q,1,Support_Ticket,Fan motor in QuietBreeze seized with a screeching sound. Definitely a bad bearing.
+REV_0248,2026-11-25,SKU_SOUNDBAR_M,5,Web_Review,Fast shipping and the CinemaBar exceeded my expectations for the price.
+REV_0245,2026-10-16,SKU_AIRPURE_PRO,4,Web_Review,Using AirPure Pro HEPA daily for two months now—super reliable and quiet.
+REV_0004,2026-11-03,SKU_DESKFAN_Q,1,Support_Ticket,Fan motor in QB Fan seized with a screeching sound. Definitely a bad bearing.
+REV_0169,2026-11-07,SKU_FASTCHARGE_100,5,App_Review,Great design and easy setup. Would happily buy another HC-100W.
+REV_0226,2026-10-25,SKU_WATERPURE,4,App_Review,Using AquaClear daily for two months now—super reliable and quiet.
+REV_0054,2026-11-24,SKU_CLAMLAMP,1,Web_Review,Brittle plastic hinge snapped on FlexArm right out of the box.
+REV_0176,2026-11-10,SKU_AIRPURE_PRO,5,App_Review,"Really solid build quality on the AP-Pro. Works smoothly every day, zero complaints."
+REV_0124,2026-10-28,SKU_AIRPURE_PRO,5,Web_Review,Fast shipping and the AP-Pro exceeded my expectations for the price.
+REV_0027,2026-10-07,SKU_BREWMASTER,1,Return_Note,Dead on day 10—BM Mini powers on with lights blinking but refuses to heat water at all.
+REV_0084,2026-10-25,SKU_FASTCHARGE_100,1,Support_Ticket,Saw tiny sparks at the USB-C plug on my HC-100W and the braided cable insulation started melting!
+REV_0158,2026-11-24,SKU_DOCKPRO,5,App_Review,Five stars for the UD-Pro. Performs exactly as advertised.
+REV_0227,2026-10-20,SKU_SOLAR_PACK,5,Web_Review,Five stars for the SunTrail. Performs exactly as advertised.
+REV_0099,2026-11-18,SKU_BLENDER_PRO,2,Support_Ticket,Coupler teeth shredded on my VortexBlend during my third smoothie.
+REV_0172,2026-11-14,SKU_FASTCHARGE_100,5,Web_Review,Great design and easy setup. Would happily buy another HyperCharge 100W GaN.
+REV_0122,2026-10-15,SKU_FASTCHARGE_100,5,App_Review,Using HC-100W daily for two months now—super reliable and quiet.
+REV_0006,2026-10-09,SKU_SMARTKETTLE,1,Return_Note,"TS Kettle stopped boiling completely after one week, panel turns on but heating coil stays cold."
+REV_0143,2026-10-08,SKU_SOUNDBAR_M,5,App_Review,Great design and easy setup. Would happily buy another CinemaBar Mini.
+REV_0008,2026-10-14,SKU_DOCKPRO,1,Return_Note,The attached USB-C cable on UD-Pro got burning hot and sparked slightly when plugged into PD power.
+REV_0011,2026-10-20,SKU_BLENDER_PRO,1,Return_Note,Tried crushing ice with VortexBlend and the drive gear stripped completely—motor spins but blades don't.
+REV_0087,2026-10-28,SKU_CLAMLAMP,2,Support_Ticket,The swivel joint on FA Lamp fractured cleanly while adjusting the lamp angle.
+REV_0134,2026-11-24,SKU_BREWMASTER,5,App_Review,Great design and easy setup. Would happily buy another BrewMaster.
+REV_0289,2026-10-25,SKU_SMARTLOCK_V2,5,App_Review,Great design and easy setup. Would happily buy another HomeGuard Lock v2.
+REV_0044,2026-11-08,SKU_BLENDER_PRO,1,Web_Review,Coupler teeth shredded on my VB-1200 during my third smoothie.
+REV_0156,2026-10-27,SKU_SOUNDBAR_M,5,App_Review,"Really solid build quality on the CinemaBar Mini. Works smoothly every day, zero complaints."
+REV_0024,2026-10-16,SKU_POWERBANK_PRO,1,Return_Note,Warning: my PB Pro puffed up and got dangerously hot when fast charging my laptop. Returning now.
+REV_0137,2026-11-25,SKU_THERMOSTAT_AI,5,App_Review,Five stars for the EcoClimate Dial. Performs exactly as advertised.
+REV_0160,2026-10-16,SKU_SOUNDBAR_M,4,Web_Review,Using CB Mini daily for two months now—super reliable and quiet.
+REV_0162,2026-11-14,SKU_FASTCHARGE_100,5,Web_Review,"Really solid build quality on the HyperCharge 100W GaN. Works smoothly every day, zero complaints."
+REV_0071,2026-11-04,SKU_BREWMASTER,2,Support_Ticket,Thermal fuse seems blown on my BrewMaster. Water stays ice cold even after 15 minutes.
+REV_0051,2026-10-25,SKU_FASTCHARGE_100,1,Return_Note,Scary experience: HC-100W cable port arced and smelled burnt when charging my MacBook at 100W.
+REV_0267,2026-11-12,SKU_DOCKPRO,5,App_Review,Fast shipping and the UD-Pro exceeded my expectations for the price.
+REV_0021,2026-10-20,SKU_CLAMLAMP,1,Return_Note,The swivel joint on FA Lamp fractured cleanly while adjusting the lamp angle.
+REV_0073,2026-10-09,SKU_FASTCHARGE_100,1,Web_Review,Saw tiny sparks at the USB-C plug on my HC-100W and the braided cable insulation started melting!
+REV_0153,2026-11-15,SKU_SMARTWATCH_5,5,Web_Review,Fast shipping and the PulseWatch exceeded my expectations for the price.
+REV_0163,2026-10-19,SKU_OLEDMON_27,4,Web_Review,Great design and easy setup. Would happily buy another CrystalView.
+REV_0195,2026-10-06,SKU_TRAVELCASE,4,Web_Review,Five stars for the ArmorCase Carry-On. Performs exactly as advertised.
+REV_0083,2026-11-07,SKU_SMARTKETTLE,2,Support_Ticket,"TempSense stopped boiling completely after one week, panel turns on but heating coil stays cold."
+REV_0042,2026-10-12,SKU_FOLDTAB_11,2,Return_Note,Plastic hinge feels super brittle—cracked near the corner on my FT-11 within 2 weeks.
+REV_0300,2026-10-12,SKU_SMARTLOCK_V2,5,App_Review,Great design and easy setup. Would happily buy another HG Lock.
+REV_0078,2026-10-05,SKU_SMARTVAC_X2,1,Return_Note,My X2 vac battery got scorching hot after 20 minutes on the dock and started swelling. Huge fire hazard!
+REV_0040,2026-10-21,SKU_FASTCHARGE_100,2,Return_Note,Scary experience: HC-100W cable port arced and smelled burnt when charging my MacBook at 100W.
+REV_0233,2026-10-14,SKU_FASTCHARGE_100,5,App_Review,Fast shipping and the HyperCharge 100W GaN exceeded my expectations for the price.
+REV_0194,2026-10-04,SKU_SMARTWATCH_5,4,App_Review,Fast shipping and the PulseWatch exceeded my expectations for the price.
+REV_0015,2026-11-24,SKU_DESKFAN_Q,2,Web_Review,Not quiet at all! My QuietBreeze developed a loud rattling vibration and stalled out after 2 weeks.
+REV_0129,2026-11-08,SKU_CLAMLAMP,4,Web_Review,"Really solid build quality on the FlexArm Desk Lamp. Works smoothly every day, zero complaints."
+REV_0111,2026-10-07,SKU_SMARTVAC_X2,1,Web_Review,"Loved suction at first, but after 3 weeks the SV-X2 battery overheated and shut off mid-clean."
+REV_0201,2026-11-20,SKU_FOLDTAB_11,4,Web_Review,Using FT-11 daily for two months now—super reliable and quiet.
+REV_0047,2026-11-12,SKU_AIRPURE_PRO,1,Support_Ticket,After a month the AP-Pro started making a horrible loud grinding rattle and the fan motor seized up.
+REV_0294,2026-11-10,SKU_BREWMASTER,5,App_Review,"Really solid build quality on the BrewMaster Mini Espresso. Works smoothly every day, zero complaints."
+REV_0202,2026-10-17,SKU_POWERBANK_PRO,5,Web_Review,Great design and easy setup. Would happily buy another PB Pro.
+REV_0170,2026-10-30,SKU_FASTCHARGE_100,5,Web_Review,Great design and easy setup. Would happily buy another HyperCharge 100W GaN.
+REV_0210,2026-10-07,SKU_MINIPC_X,5,Web_Review,Five stars for the CubeBox Mini PC. Performs exactly as advertised.
+REV_0239,2026-11-15,SKU_SOUNDBAR_M,4,App_Review,Using CinemaBar daily for two months now—super reliable and quiet.
+REV_0184,2026-10-30,SKU_OLEDMON_27,5,App_Review,Using CV-27 daily for two months now—super reliable and quiet.
+REV_0297,2026-10-17,SKU_POWERBANK_PRO,5,Web_Review,Using PB Pro daily for two months now—super reliable and quiet.
+REV_0211,2026-10-28,SKU_HUMIDIFY_S,5,App_Review,Great design and easy setup. Would happily buy another MistCalm Humidifier.
+REV_0293,2026-11-23,SKU_SHIPBOX_KIT,5,App_Review,Great design and easy setup. Would happily buy another PM Kit.
+REV_0212,2026-10-26,SKU_WATERPURE,5,App_Review,"Really solid build quality on the AC Pitcher. Works smoothly every day, zero complaints."
+REV_0033,2026-11-08,SKU_BLENDER_PRO,2,Web_Review,Coupler teeth shredded on my VB-1200 during my third smoothie.
+REV_0220,2026-11-24,SKU_CAM_OUTDOOR,5,Web_Review,"Really solid build quality on the SentinelCam. Works smoothly every day, zero complaints."
+REV_0148,2026-10-19,SKU_SOLAR_PACK,5,App_Review,Five stars for the SunTrail. Performs exactly as advertised.
+REV_0105,2026-10-08,SKU_SMARTKETTLE,1,Support_Ticket,"TempSense stopped boiling completely after one week, panel turns on but heating coil stays cold."
+REV_0106,2026-11-04,SKU_FASTCHARGE_100,1,Support_Ticket,Saw tiny sparks at the USB-C plug on my HyperCharge and the braided cable insulation started melting!
+REV_0135,2026-10-19,SKU_TRAVELCASE,4,App_Review,Five stars for the ArmorCase. Performs exactly as advertised.
+REV_0123,2026-10-05,SKU_TRAVELCASE,5,Web_Review,Using ArmorCase Carry-On daily for two months now—super reliable and quiet.
+REV_0249,2026-10-31,SKU_HUMIDIFY_S,5,Web_Review,Using MC Humidifier daily for two months now—super reliable and quiet.
+REV_0080,2026-10-09,SKU_AIRPURE_PRO,1,Support_Ticket,Stopped spinning completely after loud high-pitched squealing from the AP-Pro fan.
+REV_0214,2026-10-05,SKU_MINI_DRONE,5,Web_Review,"Really solid build quality on the SkyMini Drone S1. Works smoothly every day, zero complaints."
+REV_0215,2026-11-17,SKU_SOLAR_PACK,5,Web_Review,Fast shipping and the SunTrail exceeded my expectations for the price.
+REV_0256,2026-11-15,SKU_HUMIDIFY_S,5,Web_Review,Five stars for the MistCalm. Performs exactly as advertised.
+REV_0034,2026-10-28,SKU_SMARTVAC_X2,1,Web_Review,"Loved suction at first, but after 3 weeks the X2 vac battery overheated and shut off mid-clean."
+REV_0274,2026-11-11,SKU_SMARTLOCK_V2,4,Web_Review,Five stars for the HomeGuard. Performs exactly as advertised.
+REV_0120,2026-10-12,SKU_CLAMLAMP,1,Web_Review,The swivel joint on FlexArm fractured cleanly while adjusting the lamp angle.
+REV_0095,2026-11-01,SKU_FASTCHARGE_100,1,Return_Note,Saw tiny sparks at the USB-C plug on my HC-100W and the braided cable insulation started melting!
+REV_0253,2026-10-29,SKU_BLENDER_PRO,5,App_Review,Fast shipping and the VB-1200 exceeded my expectations for the price.
+REV_0142,2026-11-05,SKU_WATERPURE,4,App_Review,Fast shipping and the AquaClear Pitcher Pro exceeded my expectations for the price.
+REV_0262,2026-10-09,SKU_EARBUDS_ANC,5,App_Review,"Really solid build quality on the SP-ANC. Works smoothly every day, zero complaints."
+REV_0243,2026-10-15,SKU_DOCKPRO,5,Web_Review,"Really solid build quality on the UniDock Pro Hub. Works smoothly every day, zero complaints."
+REV_0127,2026-10-30,SKU_MINIPC_X,5,App_Review,Great design and easy setup. Would happily buy another CubeBox.
+REV_0061,2026-11-04,SKU_SMARTKETTLE,1,Return_Note,My TempSense shuts off lukewarm and then permanently stopped heating water. Useless!
+REV_0252,2026-11-09,SKU_EARBUDS_ANC,5,Web_Review,Great design and easy setup. Would happily buy another SP-ANC.
+REV_0224,2026-10-12,SKU_DESKFAN_Q,4,Web_Review,Great design and easy setup. Would happily buy another QB Fan.
+REV_0279,2026-10-21,SKU_AIRPURE_PRO,4,Web_Review,Using AP-Pro daily for two months now—super reliable and quiet.
+REV_0058,2026-11-23,SKU_AIRPURE_PRO,1,Support_Ticket,Stopped spinning completely after loud high-pitched squealing from the AP-Pro fan.
+REV_0131,2026-10-31,SKU_THERMOSTAT_AI,5,Web_Review,Great design and easy setup. Would happily buy another EC Dial.
+REV_0296,2026-10-21,SKU_FASTCHARGE_100,5,App_Review,Great design and easy setup. Would happily buy another HC-100W.
+REV_0299,2026-10-28,SKU_SMARTWATCH_5,5,App_Review,Great design and easy setup. Would happily buy another PW5.
+REV_0164,2026-11-03,SKU_WATERPURE,4,Web_Review,Fast shipping and the AC Pitcher exceeded my expectations for the price.
+REV_0283,2026-10-08,SKU_SHIPBOX_KIT,5,Web_Review,Fast shipping and the ProMove exceeded my expectations for the price.
+REV_0209,2026-10-25,SKU_EARBUDS_ANC,5,App_Review,Using SP-ANC daily for two months now—super reliable and quiet.
+REV_0217,2026-10-27,SKU_OLEDMON_27,5,Web_Review,Great design and easy setup. Would happily buy another CV-27.
+REV_0291,2026-11-16,SKU_TRAVELCASE,5,App_Review,"Really solid build quality on the AC CarryOn. Works smoothly every day, zero complaints."
+REV_0077,2026-11-04,SKU_BLENDER_PRO,1,Support_Ticket,Coupler teeth shredded on my VortexBlend during my third smoothie.
+REV_0075,2026-10-22,SKU_FOLDTAB_11,1,Web_Review,Plastic hinge feels super brittle—cracked near the corner on my FT-11 within 2 weeks.
+REV_0139,2026-11-10,SKU_HUMIDIFY_S,5,Web_Review,Fast shipping and the MistCalm Humidifier exceeded my expectations for the price.
+REV_0278,2026-10-16,SKU_SMARTWATCH_5,4,Web_Review,Using PulseWatch 5 daily for two months now—super reliable and quiet.
+REV_0261,2026-11-07,SKU_TRAVELCASE,5,App_Review,Using ArmorCase Carry-On daily for two months now—super reliable and quiet.
+REV_0182,2026-11-25,SKU_TRAVELCASE,5,App_Review,Great design and easy setup. Would happily buy another AC CarryOn.
+REV_0089,2026-10-28,SKU_SMARTVAC_X2,1,Support_Ticket,"Loved suction at first, but after 3 weeks the SmartVac battery overheated and shut off mid-clean."
+REV_0171,2026-10-16,SKU_SMARTWATCH_5,5,App_Review,Using PW5 daily for two months now—super reliable and quiet.
+REV_0272,2026-10-30,SKU_SHIPBOX_KIT,5,App_Review,Great design and easy setup. Would happily buy another ProMove.
+REV_0175,2026-11-10,SKU_SMARTKETTLE,5,Web_Review,Using TS Kettle daily for two months now—super reliable and quiet.
+REV_0275,2026-10-19,SKU_MINI_DRONE,5,Web_Review,Using SkyMini Drone S1 daily for two months now—super reliable and quiet.
+REV_0023,2026-11-25,SKU_SMARTVAC_X2,2,Return_Note,"Loved suction at first, but after 3 weeks the SmartVac battery overheated and shut off mid-clean."
+REV_0114,2026-11-01,SKU_DESKFAN_Q,1,Return_Note,Not quiet at all! My QuietBreeze developed a loud rattling vibration and stalled out after 2 weeks.
+REV_0183,2026-10-06,SKU_SMARTWATCH_5,5,Web_Review,Using PulseWatch 5 daily for two months now—super reliable and quiet.
+REV_0045,2026-11-13,SKU_SMARTVAC_X2,1,Support_Ticket,"Loved suction at first, but after 3 weeks the SV-X2 battery overheated and shut off mid-clean."
+REV_0116,2026-11-05,SKU_SMARTKETTLE,2,Web_Review,My TS Kettle shuts off lukewarm and then permanently stopped heating water. Useless!
+REV_0019,2026-11-14,SKU_DOCKPRO,1,Support_Ticket,The attached USB-C cable on UniDock got burning hot and sparked slightly when plugged into PD power.
+REV_0286,2026-11-15,SKU_DESKFAN_Q,4,App_Review,Great design and easy setup. Would happily buy another QuietBreeze.
+REV_0266,2026-10-10,SKU_MINI_DRONE,5,Web_Review,"Really solid build quality on the SkyMini. Works smoothly every day, zero complaints."
+REV_0032,2026-10-17,SKU_CLAMLAMP,1,Return_Note,Brittle plastic hinge snapped on FlexArm right out of the box.
+REV_0052,2026-11-11,SKU_DOCKPRO,1,Return_Note,The attached USB-C cable on UniDock got burning hot and sparked slightly when plugged into PD power.
+REV_0126,2026-11-08,SKU_SOLAR_PACK,5,Web_Review,Using ST-30W daily for two months now—super reliable and quiet.
+REV_0178,2026-10-21,SKU_SOLAR_PACK,4,Web_Review,Fast shipping and the SunTrail exceeded my expectations for the price.
+REV_0270,2026-11-18,SKU_SOLAR_PACK,5,Web_Review,Fast shipping and the SunTrail exceeded my expectations for the price.
+REV_0288,2026-11-03,SKU_OLEDMON_27,5,Web_Review,Five stars for the CrystalView 27 OLED. Performs exactly as advertised.
+REV_0055,2026-11-12,SKU_BLENDER_PRO,2,Support_Ticket,Coupler teeth shredded on my VB-1200 during my third smoothie.
+REV_0115,2026-11-21,SKU_BREWMASTER,1,Return_Note,Dead on day 10—BM Mini powers on with lights blinking but refuses to heat water at all.
+REV_0295,2026-10-03,SKU_FASTCHARGE_100,4,Web_Review,"Really solid build quality on the HyperCharge 100W GaN. Works smoothly every day, zero complaints."
+REV_0067,2026-11-17,SKU_SMARTVAC_X2,1,Web_Review,"Loved suction at first, but after 3 weeks the X2 vac battery overheated and shut off mid-clean."
+REV_0199,2026-10-18,SKU_DESKFAN_Q,5,Web_Review,Five stars for the QuietBreeze Desk Fan. Performs exactly as advertised.
+REV_0068,2026-10-15,SKU_POWERBANK_PRO,1,Return_Note,The PowerBank 20K overheats like crazy on 65W charge—casing actually bulged slightly on one side!
+REV_0031,2026-11-02,SKU_FOLDTAB_11,1,Return_Note,Plastic hinge feels super brittle—cracked near the corner on my FT-11 within 2 weeks.
+REV_0144,2026-11-02,SKU_MINIPC_X,5,App_Review,Great design and easy setup. Would happily buy another CubeBox.
+REV_0234,2026-10-21,SKU_AIRPURE_PRO,5,App_Review,Great design and easy setup. Would happily buy another AirPure Pro HEPA.
+REV_0100,2026-11-01,SKU_SMARTVAC_X2,1,Web_Review,My SmartVac battery got scorching hot after 20 minutes on the dock and started swelling. Huge fire hazard!
+REV_0133,2026-10-23,SKU_WATERPURE,5,Web_Review,Using AquaClear daily for two months now—super reliable and quiet.
+REV_0128,2026-10-29,SKU_MINI_DRONE,5,App_Review,"Really solid build quality on the S1 drone. Works smoothly every day, zero complaints."
+REV_0048,2026-10-20,SKU_DESKFAN_Q,1,Return_Note,Not quiet at all! My QuietBreeze developed a loud rattling vibration and stalled out after 2 weeks.
+REV_0189,2026-10-08,SKU_AIRPURE_PRO,4,App_Review,Five stars for the AirPure Pro HEPA. Performs exactly as advertised.
+REV_0007,2026-10-01,SKU_FASTCHARGE_100,1,Support_Ticket,Saw tiny sparks at the USB-C plug on my HC-100W and the braided cable insulation started melting!
+REV_0277,2026-10-02,SKU_WATERPURE,5,App_Review,Great design and easy setup. Would happily buy another AquaClear Pitcher Pro.
+REV_0064,2026-10-14,SKU_FOLDTAB_11,2,Support_Ticket,Plastic hinge feels super brittle—cracked near the corner on my FT-11 within 2 weeks.
+REV_0072,2026-11-12,SKU_SMARTKETTLE,2,Web_Review,My TempSense shuts off lukewarm and then permanently stopped heating water. Useless!
+REV_0167,2026-10-30,SKU_CLAMLAMP,5,App_Review,"Really solid build quality on the FA Lamp. Works smoothly every day, zero complaints."
+REV_0081,2026-10-14,SKU_DESKFAN_Q,1,Return_Note,Fan motor in QB Fan seized with a screeching sound. Definitely a bad bearing.
+REV_0102,2026-11-12,SKU_AIRPURE_PRO,2,Support_Ticket,Motor bearing noise on AP-Pro is unbearable at night—sounds like metal scraping inside.
+REV_0094,2026-11-18,SKU_SMARTKETTLE,1,Return_Note,"TS Kettle stopped boiling completely after one week, panel turns on but heating coil stays cold."
+REV_0136,2026-10-06,SKU_DOCKPRO,4,App_Review,Using UniDock daily for two months now—super reliable and quiet.
+REV_0036,2026-10-28,SKU_AIRPURE_PRO,2,Support_Ticket,Stopped spinning completely after loud high-pitched squealing from the AirPure fan.
+REV_0147,2026-11-19,SKU_WATERPURE,5,Web_Review,Five stars for the AquaClear. Performs exactly as advertised.
+REV_0020,2026-11-05,SKU_FOLDTAB_11,1,Return_Note,Plastic hinge feels super brittle—cracked near the corner on my FoldTab within 2 weeks.
+REV_0196,2026-11-20,SKU_DOCKPRO,5,Web_Review,Fast shipping and the UniDock Pro Hub exceeded my expectations for the price.
+REV_0284,2026-10-04,SKU_FOLDTAB_11,5,Web_Review,Five stars for the FoldTab. Performs exactly as advertised.
+REV_0191,2026-10-27,SKU_SOUNDBAR_M,5,App_Review,Great design and easy setup. Would happily buy another CinemaBar Mini.
+REV_0190,2026-10-30,SKU_OLEDMON_27,5,Web_Review,Five stars for the CV-27. Performs exactly as advertised.
+REV_0231,2026-10-28,SKU_AIRPURE_PRO,5,App_Review,Five stars for the AirPure. Performs exactly as advertised.
+REV_0079,2026-10-13,SKU_POWERBANK_PRO,1,Return_Note,Battery thermal issue on PB Pro. Too hot to hold after 30 minutes plugged in.
+REV_0017,2026-11-19,SKU_SMARTKETTLE,1,Support_Ticket,"TempSense stopped boiling completely after one week, panel turns on but heating coil stays cold."
+REV_0197,2026-10-05,SKU_SHIPBOX_KIT,5,Web_Review,Fast shipping and the PM Kit exceeded my expectations for the price.
+REV_0186,2026-10-31,SKU_SMARTVAC_X2,4,Web_Review,Five stars for the SmartVac. Performs exactly as advertised.
+REV_0188,2026-10-08,SKU_DESKFAN_Q,5,App_Review,"Really solid build quality on the QuietBreeze Desk Fan. Works smoothly every day, zero complaints."
+REV_0121,2026-10-29,SKU_MINIPC_X,5,Web_Review,Great design and easy setup. Would happily buy another CB-Mini.
+REV_0035,2026-11-06,SKU_POWERBANK_PRO,1,Support_Ticket,The PB Pro overheats like crazy on 65W charge—casing actually bulged slightly on one side!
+REV_0065,2026-10-02,SKU_CLAMLAMP,1,Web_Review,Brittle plastic hinge snapped on FA Lamp right out of the box.
+REV_0018,2026-10-29,SKU_FASTCHARGE_100,1,Return_Note,Saw tiny sparks at the USB-C plug on my HC-100W and the braided cable insulation started melting!
+REV_0225,2026-11-17,SKU_SOUNDBAR_M,5,Web_Review,"Really solid build quality on the CinemaBar Mini. Works smoothly every day, zero complaints."
+REV_0074,2026-10-25,SKU_DOCKPRO,1,Web_Review,The attached USB-C cable on UD-Pro got burning hot and sparked slightly when plugged into PD power.
+REV_0016,2026-11-23,SKU_BREWMASTER,1,Web_Review,Dead on day 10—BM Mini powers on with lights blinking but refuses to heat water at all.
+REV_0082,2026-11-08,SKU_BREWMASTER,1,Return_Note,Dead on day 10—BrewMaster powers on with lights blinking but refuses to heat water at all.
+REV_0263,2026-11-11,SKU_DOCKPRO,4,App_Review,Five stars for the UniDock Pro Hub. Performs exactly as advertised.
+REV_0187,2026-11-10,SKU_HUMIDIFY_S,5,App_Review,Using MC Humidifier daily for two months now—super reliable and quiet.
+REV_0208,2026-10-09,SKU_CLAMLAMP,5,App_Review,Five stars for the FA Lamp. Performs exactly as advertised.
+REV_0039,2026-11-16,SKU_SMARTKETTLE,2,Web_Review,"TS Kettle stopped boiling completely after one week, panel turns on but heating coil stays cold."
+REV_0030,2026-10-18,SKU_DOCKPRO,1,Support_Ticket,Melted connector tip on UniDock after a week of 100W pass-through charging. Immediate return.
+REV_0141,2026-11-10,SKU_EARBUDS_ANC,5,Web_Review,Fast shipping and the SonicPods ANC exceeded my expectations for the price.
+REV_0223,2026-10-18,SKU_MINIPC_X,5,Web_Review,Using CubeBox daily for two months now—super reliable and quiet.
+REV_0181,2026-11-21,SKU_AIRPURE_PRO,4,Web_Review,"Really solid build quality on the AirPure. Works smoothly every day, zero complaints."
+REV_0022,2026-11-13,SKU_BLENDER_PRO,1,Support_Ticket,Tried crushing ice with VortexBlend and the drive gear stripped completely—motor spins but blades don't.
+REV_0287,2026-10-16,SKU_BLENDER_PRO,5,Web_Review,Fast shipping and the VortexBlend exceeded my expectations for the price.
+REV_0180,2026-11-23,SKU_BREWMASTER,5,App_Review,Great design and easy setup. Would happily buy another BrewMaster.
+REV_0228,2026-10-04,SKU_DESKFAN_Q,4,Web_Review,Five stars for the QuietBreeze Desk Fan. Performs exactly as advertised.
+REV_0086,2026-11-24,SKU_FOLDTAB_11,1,Support_Ticket,The folding hinge on my FoldTab snapped right down the middle after normal opening!
+REV_0219,2026-10-10,SKU_TRAVELCASE,4,App_Review,Fast shipping and the ArmorCase exceeded my expectations for the price.
+REV_0229,2026-10-18,SKU_HUMIDIFY_S,5,App_Review,Great design and easy setup. Would happily buy another MC Humidifier.
+REV_0157,2026-10-22,SKU_EARBUDS_ANC,5,Web_Review,Great design and easy setup. Would happily buy another SP-ANC.
+REV_0152,2026-10-15,SKU_SHIPBOX_KIT,5,App_Review,"Really solid build quality on the ProMove. Works smoothly every day, zero complaints."
+REV_0168,2026-11-13,SKU_CAM_OUTDOOR,5,App_Review,"Really solid build quality on the SentinelCam 4K. Works smoothly every day, zero complaints."
+REV_0298,2026-11-25,SKU_SOUNDBAR_M,4,App_Review,Using CinemaBar daily for two months now—super reliable and quiet.
+REV_0053,2026-10-12,SKU_FOLDTAB_11,2,Return_Note,The folding hinge on my FT-11 snapped right down the middle after normal opening!
+REV_0165,2026-10-06,SKU_EARBUDS_ANC,5,Web_Review,Five stars for the SonicPods. Performs exactly as advertised.
+REV_0151,2026-11-25,SKU_SMARTKETTLE,5,App_Review,Fast shipping and the TS Kettle exceeded my expectations for the price.
+REV_0280,2026-10-03,SKU_FASTCHARGE_100,5,App_Review,Fast shipping and the HyperCharge exceeded my expectations for the price.
+REV_0093,2026-11-23,SKU_BREWMASTER,1,Return_Note,Thermal fuse seems blown on my BrewMaster. Water stays ice cold even after 15 minutes.
+REV_0221,2026-11-21,SKU_WATERPURE,5,Web_Review,Five stars for the AC Pitcher. Performs exactly as advertised.
+REV_0041,2026-10-13,SKU_DOCKPRO,2,Support_Ticket,Melted connector tip on UD-Pro after a week of 100W pass-through charging. Immediate return.
+REV_0218,2026-10-19,SKU_EARBUDS_ANC,4,Web_Review,Using SonicPods daily for two months now—super reliable and quiet.
+REV_0043,2026-10-20,SKU_CLAMLAMP,1,Support_Ticket,The swivel joint on FA Lamp fractured cleanly while adjusting the lamp angle.

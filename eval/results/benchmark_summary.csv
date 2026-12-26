@@ -1,0 +1,16 @@
+id,tier,vector_only_recall_pct,hybrid_graphrag_recall_pct,vector_only_sec,hybrid_graphrag_sec,graph_nodes,graph_edges
+Q01,Tier 1: Single-Hop,100.0,100.0,6.01,6.8,22,39
+Q02,Tier 1: Single-Hop,66.7,66.7,5.49,5.75,22,38
+Q03,Tier 1: Single-Hop,100.0,100.0,4.26,5.48,17,26
+Q04,Tier 1: Single-Hop,100.0,0.0,4.21,5.01,38,68
+Q05,Tier 1: Single-Hop,50.0,100.0,3.88,6.52,27,46
+Q06,Tier 2: Two-Hop Relational,100.0,33.3,5.62,4.13,28,50
+Q07,Tier 2: Two-Hop Relational,66.7,100.0,3.92,7.0,26,40
+Q08,Tier 2: Two-Hop Relational,66.7,100.0,5.03,5.97,18,29
+Q09,Tier 2: Two-Hop Relational,100.0,100.0,6.65,5.48,28,50
+Q10,Tier 2: Two-Hop Relational,66.7,33.3,3.58,9.97,16,23
+Q11,Tier 3: Three-Hop Supply Chain Impact,0.0,100.0,5.1,6.64,22,41
+Q12,Tier 3: Three-Hop Supply Chain Impact,50.0,100.0,4.93,5.24,12,17
+Q13,Tier 3: Three-Hop Supply Chain Impact,20.0,100.0,3.35,4.94,40,78
+Q14,Tier 3: Three-Hop Supply Chain Impact,0.0,100.0,5.85,5.25,11,13
+Q15,Tier 3: Three-Hop Supply Chain Impact,40.0,100.0,3.8,13.43,39,80

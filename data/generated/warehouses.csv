@@ -1,0 +1,7 @@
+warehouse_id,warehouse_name,region,country
+WH_JKT,Jakarta Hub,APAC,Indonesia
+WH_SGP,Singapore Hub,APAC,Singapore
+WH_BER,Berlin Hub,EMEA,Germany
+WH_RTM,Rotterdam Hub,EMEA,Netherlands
+WH_DAL,Dallas Hub,AMER,United States
+WH_TYO,Tokyo Hub,APAC,Japan
