@@ -28,7 +28,7 @@ New to any of the terms in this repo?
 | **Tier 3: Three-Hop Supply Chain (5 Qs)** | 22.0% | 64.0% | **100.0% (5/5)** |
 | **OVERALL (All 15 Questions)** | **61.8%** *(4.78s)* | **64.7%** *(5.59s)* | **82.2%** *(6.51s)* |
 
-* Full per-question answers and telemetry: [`eval/results/BENCHMARK_REPORT.md`](eval/results/BENCHMARK_REPORT.md), [`eval/results/benchmark_detailed.json`](eval/results/benchmark_detailed.json), and [`eval/results/option_a_fair_all15.json`](eval/results/option_a_fair_all15.json).
+* Full per-question answers and telemetry: [`eval/results/BENCHMARK_REPORT.md`](eval/results/BENCHMARK_REPORT.md), [`eval/results/benchmark_detailed.json`](eval/results/benchmark_detailed.json), and [`eval/results/all_tables_vector_results.json`](eval/results/all_tables_vector_results.json).
 
 ---
 
@@ -75,10 +75,10 @@ bash scripts/build_silver_gold.sh
 ### 5. Run the 15-Question Benchmark
 ```bash
 # Vector-Only (Docs: 310 rows) vs. Hybrid Vector + GraphRAG
-python3 eval/run_experiment.py
+python3 eval/run_benchmark.py
 
-# Fairness stress test: Fair Vector-Only (ALL 446 warehouse rows embedded)
-python3 eval/run_option_a_fair_vector.py
+# All-Tables Vector-Only baseline (all 446 warehouse rows embedded)
+python3 eval/run_all_tables_vector_benchmark.py
 ```
 
 ---
@@ -106,8 +106,8 @@ python3 eval/run_option_a_fair_vector.py
 │   ├── 05_vector_embeddings.sql         # ML.GENERATE_EMBEDDING for Graph nodes & Vector-Only baseline
 │   └── 06_experiment_rag_vs_graphrag.sql# Side-by-side Vector-Only vs. Hybrid GraphRAG SQL queries
 └── eval/
-    ├── questions_ground_truth.json      # 15 ground-truth questions across 1-hop, 2-hop, and 3-hop tiers
-    ├── run_experiment.py                # 15-question head-to-head BigQuery SQL benchmark runner
-    ├── run_option_a_fair_vector.py      # Fairness stress test (all 446 warehouse rows embedded)
-    └── results/                         # Raw JSON/CSV benchmark evidence & report
+    ├── questions_ground_truth.json          # 15 ground-truth questions across 1-hop, 2-hop, and 3-hop tiers
+    ├── run_benchmark.py                     # 15-question Vector-Only (Docs) vs. Hybrid GraphRAG runner
+    ├── run_all_tables_vector_benchmark.py   # 15-question All-Tables Vector-Only baseline runner (446 rows)
+    └── results/                             # Raw JSON/CSV benchmark evidence & report
 ```

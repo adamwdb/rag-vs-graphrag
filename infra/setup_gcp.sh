@@ -3,7 +3,7 @@ set -euo pipefail
 
 # ==============================================================================
 # BigQuery + BigLake Iceberg Hybrid GraphRAG — Serverless GCP Bootstrap
-# Cost profile: $0/hr when idle (BigQuery + GCS + Vertex AI pay-per-call only)
+# 100% serverless architecture (BigQuery + BigLake + GCS + Vertex AI)
 # ==============================================================================
 # Usage:
 #   export PROJECT_ID="your-gcp-project-id"

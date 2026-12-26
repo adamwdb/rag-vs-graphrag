@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """
-Step 5 Benchmark Runner: Vector-Only RAG vs. Hybrid Vector + GraphRAG inside BigQuery.
+BigQuery Benchmark Runner: Vector-Only RAG vs. Hybrid Vector + GraphRAG.
 
-Runs all 15 ground-truth supply chain questions (Tier 1 Single-Hop, Tier 2 Two-Hop,
-Tier 3 Three-Hop) using 100% BigQuery SQL (`bq query --format=json`), measures:
-  - Entity Recall (%) against exact expected_entities
-  - Latency (seconds)
-  - Side-by-side answers for Medium article evidence
-  - Real FinOps audit via region-us-central1.INFORMATION_SCHEMA.JOBS_BY_PROJECT
+Runs all 15 ground-truth supply chain questions (Single-Hop, Two-Hop, Three-Hop)
+using BigQuery SQL (`bq query --format=json`) and saves:
+  - Entity Recall (%) against expected ground-truth entities
+  - Per-query latency (seconds)
+  - Side-by-side retrieved context and generated answers
 """
 
 from __future__ import annotations
@@ -246,30 +245,6 @@ def compute_entity_recall(text: str, expected_entities: list[str]) -> tuple[floa
     return recall, matched, missed
 
 
-def run_finops_audit() -> list[dict]:
-    sql = f"""
-SELECT
-  FORMAT_TIMESTAMP('%Y-%m-%d %H:%M:%S', creation_time) AS ts_utc,
-  job_id,
-  statement_type,
-  ROUND(TIMESTAMP_DIFF(end_time, start_time, MILLISECOND) / 1000.0, 2) AS duration_sec,
-  ROUND(total_bytes_billed / POW(1024, 2), 2) AS mb_billed,
-  total_slot_ms,
-  ROUND((total_bytes_billed / POW(1024, 4)) * 6.25, 6) AS est_bq_ondemand_usd,
-  LEFT(REGEXP_REPLACE(query, r'\\s+', ' '), 100) AS query_preview
-FROM `region-{REGION}`.INFORMATION_SCHEMA.JOBS_BY_PROJECT
-WHERE creation_time >= TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 6 HOUR)
-  AND job_type = 'QUERY'
-  AND state = 'DONE'
-  AND error_result IS NULL
-  AND query LIKE '%{DATASET_ID}%'
-ORDER BY creation_time DESC
-LIMIT 100;
-"""
-    rows, _ = run_bq_json(sql)
-    return rows
-
-
 def main() -> None:
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     questions = json.loads(QUESTIONS_PATH.read_text(encoding="utf-8"))
@@ -353,17 +328,6 @@ def main() -> None:
                 r["hybrid_graphrag"]["graph_edges_retrieved"],
             ])
 
-    # Run FinOps audit
-    print("\nPulling real FinOps telemetry from INFORMATION_SCHEMA.JOBS_BY_PROJECT...")
-    finops_rows = run_finops_audit()
-    (RESULTS_DIR / "finops_jobs.json").write_text(
-        json.dumps(finops_rows, indent=2), encoding="utf-8"
-    )
-
-    total_mb = sum(float(r.get("mb_billed") or 0) for r in finops_rows)
-    total_bq_usd = sum(float(r.get("est_bq_ondemand_usd") or 0) for r in finops_rows)
-    total_slot_ms = sum(int(r.get("total_slot_ms") or 0) for r in finops_rows)
-
     # Build clean Markdown report
     lines = [
         "# Benchmark Results: Vector-Only RAG vs. Hybrid Vector + GraphRAG in BigQuery\n",
@@ -389,12 +353,9 @@ def main() -> None:
     )
 
     lines.extend([
-        "\n## 2. Real FinOps Telemetry (`INFORMATION_SCHEMA.JOBS_BY_PROJECT`)\n",
-        f"- **Total Successful BigQuery Jobs Audited (last 6h):** {len(finops_rows)}",
-        f"- **Total Data Billed:** {total_mb:.2f} MB (covered 100% by BigQuery's 1 TB/month Free Tier)",
-        f"- **Equivalent BigQuery On-Demand Cost (if outside Free Tier):** ${total_bq_usd:.6f} USD",
-        f"- **Total Slot-ms Consumed:** {total_slot_ms:,} ms",
-        "- **Estimated Vertex AI Pay-Per-Call Spend (120 reviews + 10 PDFs + 397 embeddings + 30 eval answers on Gemini 2.5 Flash):** ~$0.05 – $0.15 USD total ($0.00/hr when idle)\n",
+        "\n## 2. Architecture Execution Profile\n",
+        "- **100% Serverless Google Cloud Stack:** BigQuery (SQL compute + AI) + BigLake Managed Apache Iceberg + BigLake Object Tables + Vertex AI (`gemini-2.5-flash` & `gemini-embedding-001`).",
+        "- **Zero Infrastructure Management:** No VMs, no external Vector DB, no dedicated Graph DB clusters to provision or maintain.\n",
         "## 3. Per-Question Breakdown\n",
         "| ID | Tier | Vector-Only | Hybrid GraphRAG | Vector Missed | GraphRAG Missed |",
         "| :--- | :--- | :---: | :---: | :--- | :--- |",

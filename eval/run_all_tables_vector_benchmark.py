@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-Option A — 100% Fair Apples-to-Apples Stress Test:
-Embeds EVERY structured table (suppliers, products, warehouses, inventory)
-PLUS all 300 reviews + 10 PDFs (= 446 chunks) into `baseline_vector_chunks_all_tables`
-and re-runs Tier 3 (Q11-Q15) with Vector-Only RAG to see the true multi-hop gap
-even when Vector-Only has access to 100% of the warehouse rows!
+All-Tables Vector-Only Benchmark:
+Embeds every structured table (suppliers, products, warehouses, inventory)
+plus all 300 reviews and 10 Supplier QA PDFs (446 total rows) into
+`baseline_vector_chunks_all_tables` and evaluates all 15 questions with
+Vector-Only RAG (`VECTOR_SEARCH`, top_k=8) for an apples-to-apples comparison
+against Hybrid Vector + GraphRAG.
 """
 
 from __future__ import annotations
@@ -14,7 +15,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from run_experiment import (
+from run_benchmark import (
     CONNECTION_ID,
     DATASET_ID,
     GEMINI_ENDPOINT,
@@ -183,7 +184,7 @@ def main() -> None:
         print(f"  {tier}: {avg_r:.1f}% (avg {avg_s:.2f}s)")
     print(f"  OVERALL (15 Qs): {sum(all_r)/len(all_r):.1f}% (avg {sum(all_s)/len(all_s):.2f}s)")
 
-    out_file = RESULTS_DIR / "option_a_fair_all15.json"
+    out_file = RESULTS_DIR / "all_tables_vector_results.json"
     out_file.write_text(json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Saved: {out_file}")
 

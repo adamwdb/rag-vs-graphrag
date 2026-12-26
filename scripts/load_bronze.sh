@@ -3,7 +3,7 @@ set -euo pipefail
 
 # ==============================================================================
 # Upload local CSVs + 10 Supplier QA PDFs to GCS, create BigLake Managed
-# Apache Iceberg Bronze tables + BigLake Object Table, and load data ($0 AI cost).
+# Apache Iceberg Bronze tables + BigLake Object Table, and load data.
 # ==============================================================================
 
 : "${PROJECT_ID:?Please set PROJECT_ID}"

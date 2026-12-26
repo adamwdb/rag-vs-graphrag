@@ -4,8 +4,7 @@
 -- Replace ${PROJECT_ID}, ${REGION}, ${DATASET_ID}, ${CONNECTION_ID} before run.
 -- ==============================================================================
 
--- 1. Remote Gemini model (low-cost Flash / Flash-Lite for structured extraction & Q&A)
--- Note: Verify exact active GA Gemini endpoint in your region during Phase 1 smoke test.
+-- 1. Remote Gemini model for structured extraction & grounded Q&A
 CREATE OR REPLACE MODEL `${PROJECT_ID}.${DATASET_ID}.gemini_flash_model`
 REMOTE WITH CONNECTION `${PROJECT_ID}.${REGION}.${CONNECTION_ID}`
 OPTIONS (

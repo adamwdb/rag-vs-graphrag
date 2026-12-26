@@ -1,8 +1,8 @@
 -- ==============================================================================
 -- 03_silver_ai_extraction.sql
 -- Silver Layer: SQL-native AI extraction using AI.GENERATE_TABLE with strict
--- output_schema contracts. Includes incremental LEFT ANTI JOIN guard so already-
--- processed reviews/PDFs never re-trigger Vertex AI billing.
+-- output_schema contracts and an incremental LEFT ANTI JOIN guard so already-
+-- processed reviews are skipped on re-runs.
 -- ==============================================================================
 
 -- 1. Create Silver extraction table for reviews (run once)
@@ -20,7 +20,7 @@ CREATE TABLE IF NOT EXISTS `${PROJECT_ID}.${DATASET_ID}.silver_review_extraction
 );
 
 -- 2. Incremental AI extraction for unprocessed negative/low-rating reviews
--- Cost optimization: only call Gemini on rating <= 3 (or sample) and skip already-extracted IDs!
+-- Incremental AI extraction: focus on low-rating reviews (rating <= 3) and skip already-processed IDs
 INSERT INTO `${PROJECT_ID}.${DATASET_ID}.silver_review_extractions`
 SELECT
   review_id,
